@@ -10,6 +10,6 @@ Visit our website at [nexora-x.dev](https://nexora-x.dev) for more information.
 
 <p align="center">
   <kbd>
-    <img src="https://i.ibb.co/fGXqVKXL/image.png" alt="Valtrix Thumbnail">
+    <img src="https://i.ibb.co/fGXqVKXL/image.png" alt="nexorà Thumbnail">
   </kbd>
 </p>
